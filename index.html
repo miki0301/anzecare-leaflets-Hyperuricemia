@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>【安澤健康守護】給身體的除壓指南：陪你一起卸下沉重結晶，找回關節的輕盈步伐</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts (Noto Sans TC) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 引入 FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#2a5599', // 搭配安澤LOGO的深藍色
+                            light: '#eef2ff', // 柔和的淡藍紫色背景 (象徵舒緩除壓)
+                            accent: '#6366f1' // 靛藍/紫色調
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #eef2ff; /* 柔和粉藍/淡紫色 */
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2a5599, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @media print {
+            body { background: white; }
+            .glass-card { box-shadow: none; border: none; max-width: 100%; margin: 0; padding: 0; }
+            @page { margin: 0.6cm 0.8cm; size: A4 portrait; }
+            .no-print { display: none; }
+            /* 強制列印時內文字體至少 14pt，並縮減空隙以保證 A4 一頁 */
+            p, .print-text-large { font-size: 14pt !important; line-height: 1.4 !important; }
+            h3 { font-size: 15pt !important; }
+            h2 { font-size: 17pt !important; }
+            .text-xs { font-size: 10.5pt !important; }
+            .print-py-none { padding-top: 0px !important; padding-bottom: 0px !important; }
+            .print-my-small { margin-top: 4px !important; margin-bottom: 4px !important; }
+            .print-gap-small { gap: 10px !important; }
+            .print-p-small { padding: 10px !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen py-4 px-4 md:px-8">
+
+    <!-- 主容器 -->
+    <div class="max-w-4xl mx-auto glass-card rounded-3xl shadow-xl overflow-hidden">
+        
+        <!-- 頂部/標題區 -->
+        <header class="bg-white px-6 py-5 md:py-6 border-b-4 border-brand text-center relative print-py-none">
+            <!-- 裝飾背景 -->
+            <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+                <i class="fa-solid fa-cloud-sun absolute -right-10 -top-10 text-9xl text-brand"></i>
+                <i class="fa-solid fa-feather absolute left-5 bottom-5 text-6xl text-brand-accent"></i>
+            </div>
+
+            <!-- LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-12 md:h-14 mx-auto mb-2 relative z-10 object-contain">
+            
+            <p class="text-brand font-bold tracking-widest mb-1 text-base md:text-lg relative z-10">【安澤健康守護】</p>
+            <h1 class="text-2xl md:text-3.5xl font-black text-brand leading-tight relative z-10">
+                給身體的除壓指南<br>
+                <span class="text-xl md:text-2.5xl mt-1.5 block text-gray-700 font-bold">陪你一起卸下沉重結晶，找回關節的<span class="gradient-text">輕盈步伐</span></span>
+            </h1>
+        </header>
+
+        <!-- 內容區 -->
+        <main class="p-5 md:p-8 space-y-5 print-p-small">
+
+            <!-- 我們的身體發生了什麼事？ -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md shrink-0">
+                        <i class="fa-solid fa-circle-question"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">我們的身體發生了什麼事？</h2>
+                </div>
+                
+                <p class="text-gray-700 leading-relaxed text-base md:text-lg font-medium print-text-large">
+                    在我們身體每天進行新陳代謝時，體內會產生一種叫做「普林」的物質。而<strong>「尿酸」</strong>，其實就是普林被身體燃燒、利用之後，所留下來的<strong>「灰燼」</strong>。一般情況下，我們的腎臟就像是「24小時不停歇的垃圾車」，會自動把這些灰燼裝車載出體外。
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-4 print-gap-small">
+                    <!-- 垃圾車載不完卡片 -->
+                    <div class="bg-amber-50/80 border-l-4 border-amber-500 p-4 rounded-r-2xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-amber-800">
+                            <i class="fa-solid fa-truck-trash text-2xl"></i>
+                            <h3 class="text-lg font-bold">灰燼太多，垃圾車來不及載</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                            當工作壓力大、水喝不夠，或是吃進太多高普林食物時，血液中的灰燼（尿酸）濃度就會變高。
+                        </p>
+                    </div>
+
+                    <!-- 結晶卡片 -->
+                    <div class="bg-red-50/80 border-l-4 border-red-500 p-4 rounded-r-2xl shadow-sm print-p-small">
+                        <div class="flex items-center gap-3 mb-1.5 text-red-800">
+                            <i class="fa-solid fa-gem text-2xl"></i>
+                            <h3 class="text-lg font-bold">卡在關節的「尖銳小砂礫」</h3>
+                        </div>
+                        <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                            一旦水分不足，灰燼會在關節處凝聚成尿酸結晶。當免疫大軍前來清理，就會引發關節紅、腫、痛的抗議。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 核心生活處方 -->
+            <section class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-accent text-white w-9 h-9 rounded-full flex items-center justify-center text-lg shadow-md">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h2 class="text-xl md:text-2xl font-bold text-gray-800">核心生活處方：三個排酸習慣，我們一起練習！</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4 print-gap-small">
+                    <!-- 水分魔法 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-blue-50 text-blue-600 w-12 h-12 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-faucet-drip"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">💧 水分：最天然沖水馬桶</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>天天多喝水：</strong>水是最好的排酸媒介。<br>
+                                <strong>建議喝水量：</strong>每天喝足 <strong>2000-2500 毫升</strong>。想像每一次上廁所，都是把體內的小砂礫溫柔沖走。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 飲食魔法 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-amber-50 text-amber-600 w-12 h-12 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-utensils"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🍽 飲食：聰明挑選享受不減</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>避開精華：</strong>少喝火鍋湯、少吃內臟。<br>
+                                <strong>謝絕酒精：</strong>酒精會攔截排酸通道。<br>
+                                <strong>低脂乳品：</strong>每天一杯鮮乳或優格，可當排酸加速器。
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 體重魔法 -->
+                    <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between hover:-translate-y-0.5 transition duration-300 print-p-small">
+                        <div>
+                            <div class="bg-purple-50 text-purple-600 w-12 h-12 mx-auto rounded-full flex items-center justify-center text-xl mb-2">
+                                <i class="fa-solid fa-weight-scale"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800 text-center mb-1">🧘 體重：溫和減重不躁進</h3>
+                            <p class="text-gray-700 text-sm md:text-base leading-relaxed font-medium print-text-large">
+                                <strong>拒絕極端斷食：</strong>減重必須循序漸進。千萬不要不吃或暴瘦。<br>
+                                <strong>為什麼呢？</strong>身體在大規模燃脂時，會釋放更多酸性物質，反而會把垃圾車堵得更嚴重。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 建議就醫與諮詢管道 -->
+            <section class="grid md:grid-cols-2 gap-4 pt-1 print-gap-small">
+                <!-- 建議就醫科別 -->
+                <div class="bg-gray-50 p-4 rounded-2xl border border-gray-200 flex flex-col justify-center print-p-small">
+                    <h3 class="text-base md:text-lg font-bold text-gray-800 mb-1.5 flex items-center gap-2">
+                        <i class="fa-solid fa-stethoscope text-brand"></i> 建議就醫 / 追蹤科別
+                    </h3>
+                    <p class="text-gray-600 text-xs md:text-sm mb-2 leading-tight">
+                        若尿酸值長期大於或等於7.0 mg/dL，或關節開始出現腫痛：
+                    </p>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-brand text-white px-3 py-1 rounded-full text-sm font-semibold shadow-sm">風濕免疫科</span>
+                        <span class="bg-brand text-white px-3 py-1 rounded-full text-sm font-semibold shadow-sm">過敏風濕免疫科</span>
+                    </div>
+                </div>
+
+                <!-- 安心諮詢管道 -->
+                <div class="bg-brand text-white p-4 rounded-2xl shadow-lg relative overflow-hidden print-p-small">
+                    <div class="absolute -right-4 -bottom-4 opacity-10">
+                        <i class="fa-solid fa-comments text-7xl"></i>
+                    </div>
+                    <h3 class="font-bold mb-1 flex items-center gap-2 relative z-10 text-base md:text-lg">
+                        <i class="fa-solid fa-heart-circle-check"></i> 健康路上，你從來不是一個人
+                    </h3>
+                    <p class="text-brand-light text-sm md:text-base leading-relaxed relative z-10 font-medium print-text-large">
+                        安澤隨時陪伴您。不論是想了解健檢報告數值，或想聊聊生活中的飲食調整，都歡迎預約諮詢！
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- 頁尾/免責聲明 -->
+        <footer class="bg-gray-100 py-4 px-6 text-center border-t border-gray-200 flex flex-col items-center">
+            <!-- 頁尾 LOGO -->
+            <img src="安澤健康顧問%20Anzecare%20Health.png" alt="安澤健康顧問 Anzecare Health" class="h-8 md:h-9 mb-2 object-contain opacity-75">
+            
+            <p class="text-xs md:text-sm text-gray-600 flex items-center justify-center gap-2 font-medium">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                免責聲明：本單張僅供健康衛教參考，具體診斷、用藥與治療請遵照醫囑。
+            </p>
+            <p class="text-xs text-gray-400 mt-1">&copy; 安澤健康顧問 Anzecare Health Consulting</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
